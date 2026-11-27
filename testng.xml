@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParaBank E2E Automation Suite">
+    <listeners>
+        <listener class-name="com.base.ExtentListener"/>
+    </listeners>
+    <test name="ParaBank End-to-End Flows">
+        <classes>
+            <class name="com.tests.ParaBankE2ETest"/>
+        </classes>
+    </test>
+</suite>
